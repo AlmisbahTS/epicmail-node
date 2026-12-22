@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Node.js client for the EpicMail Sending API",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlmisbahTS/epicmail-node.git"
+  },
+  "homepage": "https://github.com/AlmisbahTS/epicmail-node#readme",
+  "bugs": {
+    "url": "https://github.com/AlmisbahTS/epicmail-node/issues"
+  },
   "type": "module",
   "exports": {
     ".": {
@@ -12,10 +20,19 @@
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
-  "engines": { "node": ">=20.19" },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
   "sideEffects": false,
-  "keywords": ["email", "epicmail", "transactional", "sending api"],
+  "keywords": [
+    "email",
+    "epicmail",
+    "transactional",
+    "sending api"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
